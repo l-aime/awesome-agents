@@ -42,6 +42,7 @@ A curated collection of cutting-edge AI agent projects, frameworks, and research
 | [Codex](https://github.com/openai/codex) | Lightweight coding agent that runs in your terminal | Rust | 34k+ | 2024 |
 | [CodeT5+](https://github.com/salesforce/CodeT5) | Code-aware language models for code understanding and generation | Python | 5k+ | 2024 |
 | [CodeGeeX](https://github.com/THUDM/CodeGeeX) | A large-scale multilingual code generation model | Python | 3k+ | 2024 |
+| [RustChain Bounty Hunter Agent](https://github.com/Scottcjn/rustchain-bounties) | Autonomous agent that finds and claims RustChain bounty tasks on GitHub, evaluates feasibility, implements PRs, and earns RTC cryptocurrency automatically | Python | - | 2026 |
 
 ### 🔬 Research & Analysis Agents
 
