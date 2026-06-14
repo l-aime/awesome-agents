@@ -78,6 +78,7 @@ A curated collection of cutting-edge AI agent projects, frameworks, and research
 | [Agno](https://github.com/agno-agi/agno) | Full-stack framework for building Multi-Agent Systems with memory, knowledge and reasoning | Python | 31k+ | 2024 |
 | [SmolAgents](https://github.com/huggingface/smolagents) | 🤗 smolagents: a barebones library for agents that think in code | Python | 22k+ | 2024 |
 | [Swarm](https://github.com/openai/swarm) | Educational framework exploring ergonomic, lightweight multi-agent orchestration | Python | 20k+ | 2024 |
+| [OpenAcme](https://github.com/sandydasari/openacme) | Local-first AI workforce — named agents with roles, tools, memory, and MCP servers that self-organize through task delegation | TypeScript | - | 2025 |
 
 ### 💼 Business & Productivity Agents
 
