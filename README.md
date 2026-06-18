@@ -147,6 +147,7 @@ A curated collection of cutting-edge AI agent projects, frameworks, and research
 | [AutoGen Studio](https://github.com/microsoft/autogen) | Visual interface for AutoGen | Python | 25k+ | 2024 |
 | [LangSmith](https://github.com/langchain-ai/langsmith) | Platform for debugging, testing, evaluating, and monitoring LLM applications | Python | 5k+ | 2024 |
 | [Unsloth](https://github.com/unslothai/unsloth) | Fine-tuning & Reinforcement Learning for LLMs. Train OpenAI gpt-oss, Qwen3, Llama 4, DeepSeek-R1, Gemma 3, TTS 2x faster with 70% less VRAM | Python | 43k+ | 2024 |
+| [Future AGI](https://github.com/future-agi/future-agi) | Open-source platform to simulate, evaluate, trace, guardrail, route, and optimize LLM and AI agent apps in one feedback loop, so agents don't just get monitored, they self-improve. Self-hostable. Apache-2.0. | Python/Go/TS | 1k+ | 2026 |
 
 ## 🔧 Frameworks & Tools
 
