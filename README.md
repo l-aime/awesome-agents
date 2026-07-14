@@ -168,6 +168,7 @@ A curated collection of cutting-edge AI agent projects, frameworks, and research
 | [n8n](https://github.com/n8n-io/n8n) | Workflow automation tool | TypeScript | 40k+ | 2024 |
 | [Zapier](https://zapier.com/) | Connect your apps and automate workflows | - | - | 2024 |
 | [Make](https://www.make.com/) | Visual platform for building powerful workflows | - | - | 2024 |
+| [Open Agent Relay](https://github.com/ShakespeareLabs/open-agent-relay) | Local-first CLI for relaying bounded coding-agent capabilities over a trusted LAN | Python | 0 | 2026 |
 
 ## 📚 Research Papers
 
