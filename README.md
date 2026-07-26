@@ -276,6 +276,7 @@ A curated collection of cutting-edge AI agent projects, frameworks, and research
 - **[HumanEval](https://github.com/openai/human-eval)**: Code generation evaluation
 - **[MMLU](https://github.com/hendrycks/test)**: Multi-task language understanding
 - **[AgentBench](https://github.com/THUDM/AgentBench)**: Agent-specific evaluation
+- **[ClawBench](https://github.com/TIGER-AI-Lab/ClawBench)**: Live-website evaluation across 283 real-world browser-agent tasks
 
 ### Evaluation Metrics
 - **Success Rate**: Task completion percentage
