@@ -73,6 +73,7 @@ A curated collection of cutting-edge AI agent projects, frameworks, and research
 | [AgentVerse](https://github.com/OpenBMB/AgentVerse) | A Framework for Multi-Agent Collaboration | Python | 5k+ | 2024 |
 | [CAMEL](https://github.com/camel-ai/camel) | Communicative Agents for Mind Exploration | Python | 8k+ | 2024 |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | Build stateful, multi-actor applications with LLMs | Python | 15k+ | 2024 |
+| [LightAgent](https://github.com/wanxingai/LightAgent) | Lightweight Python framework with tools, memory, MCP/SSE, Skills, workflows, and LightSwarm | Python | 1.2k+ | 2026 |
 | [AutoGen](https://github.com/microsoft/autogen) | A programming framework for agentic AI | Python | 48k+ | 2024 |
 | [CrewAI Inc](https://github.com/crewAIInc/crewAI) | Framework for orchestrating role-playing, autonomous AI agents | Python | 35k+ | 2024 |
 | [Agno](https://github.com/agno-agi/agno) | Full-stack framework for building Multi-Agent Systems with memory, knowledge and reasoning | Python | 31k+ | 2024 |
