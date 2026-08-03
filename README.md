@@ -78,6 +78,7 @@ A curated collection of cutting-edge AI agent projects, frameworks, and research
 | [Agno](https://github.com/agno-agi/agno) | Full-stack framework for building Multi-Agent Systems with memory, knowledge and reasoning | Python | 31k+ | 2024 |
 | [SmolAgents](https://github.com/huggingface/smolagents) | 🤗 smolagents: a barebones library for agents that think in code | Python | 22k+ | 2024 |
 | [Swarm](https://github.com/openai/swarm) | Educational framework exploring ergonomic, lightweight multi-agent orchestration | Python | 20k+ | 2024 |
+| [Octochains](https://github.com/ahmadvh/octochains) | Parallel isolated multi-agent reasoning with a centralized aggregator layer for auditable consensus | Python | 362 | 2026 |
 
 ### 💼 Business & Productivity Agents
 
@@ -159,6 +160,7 @@ A curated collection of cutting-edge AI agent projects, frameworks, and research
 | [Semantic Kernel](https://github.com/microsoft/semantic-kernel) | Integrate cutting-edge LLM technology quickly and easily into your apps | C#/Python | 15k+ | 2024 |
 | [Haystack](https://github.com/deepset-ai/haystack) | LLM framework for building production-ready applications | Python | 10k+ | 2024 |
 | [Flowise](https://github.com/FlowiseAI/Flowise) | Drag & drop UI to build your customized LLM flow | TypeScript | 15k+ | 2024 |
+
 
 ### Agent Orchestration
 
