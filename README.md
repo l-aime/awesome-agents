@@ -48,6 +48,7 @@ A curated collection of cutting-edge AI agent projects, frameworks, and research
 | Project | Description | Language | Stars | Last Updated |
 |---------|-------------|----------|-------|--------------|
 | [GPT Researcher](https://github.com/assafelovic/gpt-researcher) | GPT based autonomous researcher that helps in researching various topics | Python | 8k+ | 2024 |
+| [Dr. Claw](https://github.com/OpenLAIR/dr-claw) | Local, model-agnostic workspace for survey, ideation, experiment, publication, and promotion | JavaScript | 1k+ | 2026 |
 | [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | An experimental open-source attempt to make GPT-4 fully autonomous | Python | 150k+ | 2024 |
 | [BabyAGI](https://github.com/yoheinakajima/babyagi) | An AI-powered task management system | Python | 20k+ | 2024 |
 | [Vanna](https://github.com/vanna-ai/vanna) | 🤖 Chat with your SQL database 📊. Accurate Text-to-SQL Generation via LLMs using RAG 🔄 | Python | 19k+ | 2024 |
