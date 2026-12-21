@@ -203,7 +203,7 @@ A curated collection of cutting-edge AI agent projects, frameworks, and research
 ### Content Creation
 - **Writing**: [Jasper](https://www.jasper.ai/), [Copy.ai](https://www.copy.ai/), [Writesonic](https://writesonic.com/)
 - **Design**: [Midjourney](https://www.midjourney.com/), [DALL-E](https://openai.com/dall-e-2), [Stable Diffusion](https://stability.ai/)
-- **Video Production**: [Runway](https://runwayml.com/), [Synthesia](https://www.synthesia.io/)
+- **Video Production**: [Runway](https://runwayml.com/), [Synthesia](https://www.synthesia.io/), [Maestro MCP](https://github.com/AceDataCloud/MaestroMCP) (narration, captions, and retrieval by task ID via a metered service)
 - **Social Media**: [Buffer](https://buffer.com/), [Hootsuite](https://hootsuite.com/)
 
 ### Business Operations
