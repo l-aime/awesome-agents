@@ -204,7 +204,7 @@ A curated collection of cutting-edge AI agent projects, frameworks, and research
 - **Writing**: [Jasper](https://www.jasper.ai/), [Copy.ai](https://www.copy.ai/), [Writesonic](https://writesonic.com/)
 - **Design**: [Midjourney](https://www.midjourney.com/), [DALL-E](https://openai.com/dall-e-2), [Stable Diffusion](https://stability.ai/)
 - **Video Production**: [Runway](https://runwayml.com/), [Synthesia](https://www.synthesia.io/)
-- **Social Media**: [Buffer](https://buffer.com/), [Hootsuite](https://hootsuite.com/)
+- **Social Media**: [Buffer](https://buffer.com/), [Hootsuite](https://hootsuite.com/), [Sofia](https://www.sofia-post.com/en)
 
 ### Business Operations
 - **Customer Service**: [Intercom](https://www.intercom.com/), [Zendesk](https://www.zendesk.com/)
